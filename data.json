@@ -1,0 +1,66 @@
+{
+  "LUANAR": {
+    "INV-2026-001": {
+      "student": "BUN/IRR/2025/001",
+      "name": "Alex Banda",
+      "balance": 250000,
+      "due": "2026-04-15",
+      "semester": "2026/1"
+    },
+    "INV-2026-002": {
+      "student": "BUN/AGR/2025/045",
+      "name": "Jane Phiri",
+      "balance": 180000,
+      "due": "2026-03-20",
+      "semester": "2026/1"
+    }
+  },
+  "UNIMA": {
+    "INV-UNI-456": {
+      "student": "UNIMA/ENG/2024/123",
+      "name": "John Smith",
+      "balance": 320000,
+      "due": "2026-04-10",
+      "semester": "2026/1"
+    },
+    "INV-UNI-457": {
+      "student": "UNIMA/LAW/2024/078",
+      "name": "Grace Mwale",
+      "balance": 290000,
+      "due": "2026-04-05",
+      "semester": "2026/1"
+    }
+  },
+  "MUST": {
+    "INV-MST-901": {
+      "student": "MUST/BIT/2025/001",
+      "name": "Kelvin Chalamira",
+      "balance": 450000,
+      "due": "2026-05-10",
+      "semester": "2026/1"
+    },
+    "INV-MST-902": {
+      "student": "MUST/BSC/2025/045",
+      "name": "Loveness Kapichi",
+      "balance": 400000,
+      "due": "2026-04-20",
+      "semester": "2026/1"
+    }
+  },
+  "MUBAS": {
+    "INV-MUB-101": {
+      "student": "MUBAS/BUS/2025/034",
+      "name": "Patrick Chirwa",
+      "balance": 195000,
+      "due": "2026-04-20",
+      "semester": "2026/1"
+    },
+    "INV-MUB-102": {
+      "student": "MUBAS/IT/2025/067",
+      "name": "Veronica Lungu",
+      "balance": 210000,
+      "due": "2026-04-12",
+      "semester": "2026/1"
+    }
+  }
+}
